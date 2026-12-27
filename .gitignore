@@ -1,0 +1,3 @@
+data/*.csv
+tableau/*.csv
+.DS_Store
