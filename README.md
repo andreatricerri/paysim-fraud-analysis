@@ -6,7 +6,7 @@
 
 [**Interactive dashboard on Tableau Public**](https://public.tableau.com/app/profile/andrea.tricerri/viz/PaySimPaymentFraudAnalysis/PaySimFraud)
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Data
 
